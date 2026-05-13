@@ -1,0 +1,10 @@
+{
+	"id": "napkin-ai-visuals",
+	"name": "Napkin AI Visuals",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Generate AI-powered visuals from your text using the Napkin AI API",
+	"author": "Napkin Plugin",
+	"authorUrl": "https://napkin.ai",
+	"isDesktopOnly": false
+}

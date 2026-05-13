@@ -1,0 +1,13 @@
+{
+  "apiToken": "sk-8ae9f8cde7270a5bee11d92ffbe3a05ebc947861da87826059b3fc8fc86a243d",
+  "defaultFormat": "svg",
+  "defaultStyleId": "",
+  "defaultColorMode": "light",
+  "defaultLanguage": "en-US",
+  "defaultOrientation": "auto",
+  "defaultNumberOfVisuals": 1,
+  "defaultVisualQuery": "",
+  "attachmentFolder": "napkin-visuals",
+  "pollIntervalMs": 3000,
+  "maxPollAttempts": 40
+}

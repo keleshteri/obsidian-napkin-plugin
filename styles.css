@@ -1,0 +1,62 @@
+/* Napkin AI Visuals plugin styles */
+
+.napkin-modal {
+	max-width: 620px;
+	width: 100%;
+}
+
+.napkin-modal h2 {
+	margin-bottom: 16px;
+}
+
+.napkin-modal .setting-item {
+	border-top: none;
+	padding: 6px 0;
+}
+
+.napkin-modal .setting-item-control {
+	flex-shrink: 0;
+}
+
+.napkin-textarea {
+	width: 100% !important;
+	min-width: 100%;
+	resize: vertical;
+	font-family: var(--font-text);
+	font-size: var(--font-ui-small);
+}
+
+.napkin-status {
+	margin: 14px 0 4px;
+	padding: 8px 14px;
+	border-radius: 6px;
+	background: var(--background-secondary);
+	font-size: var(--font-ui-small);
+	min-height: 36px;
+	display: flex;
+	align-items: center;
+	transition: background 0.15s ease;
+}
+
+.napkin-status:empty {
+	display: none;
+}
+
+.napkin-status--error {
+	background: var(--background-modifier-error);
+	color: var(--text-error);
+}
+
+.napkin-status--active {
+	background: var(--background-modifier-success);
+	color: var(--text-success);
+}
+
+.napkin-btn-row {
+	display: flex;
+	justify-content: flex-end;
+	gap: 8px;
+	margin-top: 16px;
+	padding-top: 12px;
+	border-top: 1px solid var(--background-modifier-border);
+}
